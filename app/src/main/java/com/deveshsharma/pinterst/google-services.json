@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1065991207241",
+    "project_id": "pinterst-37ccb",
+    "storage_bucket": "pinterst-37ccb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1065991207241:android:b763d6a1cf31600d3a4298",
+        "android_client_info": {
+          "package_name": "com.deveshsharma.pinterst"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1065991207241-atcth30uad42459fn36t3md1at6em504.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.deveshsharma.pinterst",
+            "certificate_hash": "af060a53fb239390fcea8c43b9729f7b0a903e46"
+          }
+        },
+        {
+          "client_id": "1065991207241-ochd34pha1eksmk3aepo30ptoshoqkt4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCAkgLwVimpxhWCjvcZzwNUzHGbCIp1_0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1065991207241-ochd34pha1eksmk3aepo30ptoshoqkt4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

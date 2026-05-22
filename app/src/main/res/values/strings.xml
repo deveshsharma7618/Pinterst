@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Pinterst</string>
+    <string name="title_activity_main">MainActivity</string>
+    <string name="title_activity_splash">Pinora</string>
+    <string name="title_activity_signin">SigninActivity</string>
+    <string name="title_activity_signup">SignupActivity</string>
+    <string name="title_activity_home">HomeActivity</string>
+    <string name="server_client_id">1065991207241-ochd34pha1eksmk3aepo30ptoshoqkt4.apps.googleusercontent.com</string>
+    <string name="title_activity_upload_post">UploadPostActivity</string>
+</resources>
